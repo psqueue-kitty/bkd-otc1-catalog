@@ -1,0 +1,218 @@
+{
+ "company": "บริษัท บางกอกดรัก จำกัด",
+ "brand": "BANGKOK DRUG",
+ "accessHash": "3242048307075221",
+ "lineUrl": "",
+ "contactText": "สอบถามข้อมูลผลิตภัณฑ์เพิ่มเติม ได้ที่ทีมขายของ บริษัท บางกอกดรัก จำกัด",
+ "launch": {
+  "title": "คลิปเปิดตัวเสือเจ้าสัว",
+  "src": "clip-launch-v.mp4",
+  "poster": "clip-launch-v.jpg"
+ },
+ "banners": [
+  {
+   "tag": "เปิดตัวใหม่",
+   "title": "เสือเจ้าสัว",
+   "sub": "ยาน้ำแก้ไอ ผสมมะแว้ง และ ปีแป่ · ผสมมะขามป้อม",
+   "img": "launch.jpg",
+   "fit": "cover",
+   "go": "#/g/rich-tiger"
+  },
+  {
+   "tag": "แนะนำ",
+   "title": "Capsika-MR Cream",
+   "sub": "ครีมสมุนไพรบรรเทาปวดกล้ามเนื้อ",
+   "img": "prod-capsika-mr.jpg",
+   "go": "#/p/capsika-mr"
+  },
+  {
+   "tag": "แนะนำ",
+   "title": "Plaivana Cool Spray",
+   "sub": "สเปรย์สมุนไพรไพล",
+   "img": "prod-plaivana-spray.jpg",
+   "go": "#/p/plaivana-spray"
+  },
+  {
+   "tag": "แนะนำ",
+   "title": "B.A.N.A.",
+   "sub": "Banago · Banagas · Banagux",
+   "img": "prod-banago.jpg",
+   "go": "#/g/bana"
+  }
+ ],
+ "groups": [
+  {
+   "id": "rich-tiger",
+   "name": "เสือเจ้าสัว",
+   "sub": "Rich Tiger · ยาน้ำแก้ไอสมุนไพร",
+   "logo": "app-logo-tiger.png",
+   "ids": [
+    "syrup1",
+    "syrup2"
+   ]
+  },
+  {
+   "id": "capsika",
+   "name": "Capsika",
+   "sub": "บรรเทาปวดกล้ามเนื้อและข้อ",
+   "ids": [
+    "capsika-gel",
+    "capsika-25",
+    "capsika-75",
+    "capsika-mr"
+   ]
+  },
+  {
+   "id": "plaivana",
+   "name": "Plaivana",
+   "sub": "ไพลวานา · ผลิตภัณฑ์ไพล",
+   "ids": [
+    "plaivana-cream",
+    "plaivana-spray"
+   ]
+  },
+  {
+   "id": "kachana",
+   "name": "Kachana",
+   "sub": "Kachana · Kachaa",
+   "ids": [
+    "kachana",
+    "kachaa-nito",
+    "kachaa-plus"
+   ]
+  },
+  {
+   "id": "baidy",
+   "name": "Baidy",
+   "sub": "Dietary Supplement",
+   "ids": [
+    "baidy-forte",
+    "baidy-jelly-fiber",
+    "baidy-colla-glow"
+   ]
+  },
+  {
+   "id": "bana",
+   "name": "B.A.N.A.",
+   "sub": "Banago · Banagas · Banagux",
+   "ids": [
+    "banago",
+    "banagas",
+    "banagux-op"
+   ]
+  },
+  {
+   "id": "pain",
+   "name": "Pain",
+   "sub": "ยาแก้ปวดและลดอักเสบ",
+   "ids": [
+    "nacoxib-90",
+    "rocki-20",
+    "rocki-gel",
+    "tradolgesic",
+    "noraphen",
+    "gynogesic-500",
+    "difengesic"
+   ]
+  },
+  {
+   "id": "glucosamine",
+   "name": "Glucosamine",
+   "sub": "Glucosa 500 / 750 / 1500",
+   "ids": [
+    "glucosa-500",
+    "glucosa-750",
+    "glucosa-1500"
+   ]
+  },
+  {
+   "id": "respiratory",
+   "name": "ทางเดินหายใจ",
+   "sub": "ยาแก้ไอ ละลายเสมหะ",
+   "ids": [
+    "syrup1",
+    "syrup2",
+    "dextromethorphan",
+    "mucobrox",
+    "acetyl-xl",
+    "alesof"
+   ]
+  },
+  {
+   "id": "generic",
+   "name": "Generic drug",
+   "sub": "ยาสามัญคุณภาพ",
+   "ids": [
+    "clinovir-tab",
+    "cephalex-500mg",
+    "cephalex-500fc",
+    "sporoxyl",
+    "zenzera",
+    "zenzera-susp",
+    "gastrosec-20",
+    "famotab",
+    "clinimet",
+    "domper-m",
+    "spascopan",
+    "spasium",
+    "stugin",
+    "flunarizine",
+    "allerax-fc",
+    "alesof"
+   ]
+  },
+  {
+   "id": "derma",
+   "name": "Derma",
+   "sub": "ครีม ขี้ผึ้ง ผลิตภัณฑ์ผิวหนัง",
+   "ids": [
+    "radiara",
+    "clenine",
+    "clinovir-cream",
+    "bactafect",
+    "zynolog",
+    "zyno-002",
+    "zyno-01",
+    "clinivate-n",
+    "skinfect",
+    "skinfect-b",
+    "clinoderm",
+    "sporaxyl-cream",
+    "fango",
+    "fango-bd"
+   ]
+  }
+ ],
+ "animation": [
+  {
+   "tag": "เสือเจ้าสัว",
+   "title": "คลิปเปิดตัวเสือเจ้าสัว",
+   "src": "clip-launch-v.mp4",
+   "poster": "clip-launch-v.jpg"
+  },
+  {
+   "tag": "เสือเจ้าสัว",
+   "title": "ยาน้ำแก้ไอ ผสมมะแว้ง และ ปีแป่",
+   "src": "syrup1.mp4",
+   "poster": "syrup1.jpg"
+  },
+  {
+   "tag": "เสือเจ้าสัว",
+   "title": "ยาน้ำแก้ไอ ผสมมะขามป้อม",
+   "src": "syrup2.mp4",
+   "poster": "syrup2.jpg"
+  },
+  {
+   "tag": "B.A.N.A.",
+   "title": "BanaGux OP",
+   "src": "clip-banagux-op.mp4",
+   "poster": "clip-banagux-op.jpg"
+  },
+  {
+   "tag": "Pain",
+   "title": "ข้อมูลคลินิก Nacoxib 90 mg",
+   "src": "clip-nacoxib-90b.mp4",
+   "poster": "clip-nacoxib-90b.jpg"
+  }
+ ]
+}
