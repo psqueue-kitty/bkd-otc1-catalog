@@ -60,7 +60,8 @@
     "capsika-25",
     "capsika-75",
     "capsika-mr"
-   ]
+   ],
+   "logo": "logo-capsika.png"
   },
   {
    "id": "plaivana",
@@ -69,7 +70,8 @@
    "ids": [
     "plaivana-cream",
     "plaivana-spray"
-   ]
+   ],
+   "logo": "logo-plaivana.png"
   },
   {
    "id": "kachana",
@@ -123,7 +125,8 @@
     "glucosa-500",
     "glucosa-750",
     "glucosa-1500"
-   ]
+   ],
+   "logo": "logo-glucosa.png"
   },
   {
    "id": "respiratory",
@@ -213,6 +216,12 @@
    "title": "ข้อมูลคลินิก Nacoxib 90 mg",
    "src": "clip-nacoxib-90b.mp4",
    "poster": "clip-nacoxib-90b.jpg"
+  },
+  {
+   "tag": "Capsika",
+   "title": "Capsika-25 Lotion",
+   "src": "clip-capsika-25.mp4",
+   "poster": "clip-capsika-25.jpg"
   }
  ]
 }
