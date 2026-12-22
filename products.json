@@ -310,11 +310,6 @@
     "type": "image",
     "src": "syrup1.jpg",
     "name": "ยาน้ำแก้ไอ ผสมมะแว้ง และ ปีแป่"
-   },
-   {
-    "type": "video",
-    "src": "syrup1.mp4",
-    "name": "คลิปสินค้า"
    }
   ],
   "docs": [],
@@ -389,8 +384,9 @@
    },
    {
     "type": "video",
-    "src": "syrup2.mp4",
-    "name": "คลิปสินค้า"
+    "src": "clip-richtiger-cool.mp4",
+    "name": "Rich Tiger สูตรเย็น Animation",
+    "poster": "clip-richtiger-cool.jpg"
    }
   ],
   "docs": [],
@@ -444,6 +440,12 @@
     "type": "image",
     "src": "prod-capsika-mr.jpg",
     "name": "Capsika-MR Cream"
+   },
+   {
+    "type": "video",
+    "src": "clip-capsika-mr.mp4",
+    "name": "Capsika MR Animation",
+    "poster": "clip-capsika-mr.jpg"
    }
   ],
   "docs": [],
