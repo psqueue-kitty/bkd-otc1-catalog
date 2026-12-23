@@ -60,8 +60,7 @@
     "capsika-25",
     "capsika-75",
     "capsika-mr"
-   ],
-   "logo": "logo-capsika.png"
+   ]
   },
   {
    "id": "plaivana",
@@ -70,8 +69,7 @@
    "ids": [
     "plaivana-cream",
     "plaivana-spray"
-   ],
-   "logo": "logo-plaivana.png"
+   ]
   },
   {
    "id": "kachana",
@@ -125,8 +123,7 @@
     "glucosa-500",
     "glucosa-750",
     "glucosa-1500"
-   ],
-   "logo": "logo-glucosa.png"
+   ]
   },
   {
    "id": "respiratory",
@@ -210,12 +207,6 @@
    "title": "Capsika-25 Lotion",
    "src": "clip-capsika-25.mp4",
    "poster": "clip-capsika-25.jpg"
-  },
-  {
-   "tag": "เสือเจ้าสัว",
-   "title": "Rich Tiger สูตรเย็น",
-   "src": "clip-richtiger-cool.mp4",
-   "poster": "clip-richtiger-cool.jpg"
   },
   {
    "tag": "Capsika",
