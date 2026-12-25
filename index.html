@@ -207,7 +207,7 @@ function vProduct(id,from){
   const p=P(id);if(!p)return vCats();
   const g=CFG.groups.find(g=>g.ids.includes(id));
   const badges=[p.type,...(p.badges||[])].filter(Boolean);
-  const packs=(p.packs||[]).length?`<div class="card sec"><h4>ขนาดบรรจุ และราคา</h4><table><tr><th>ขนาดบรรจุ</th><th style="text-align:right">ราคา (Sticker Price)</th></tr>${p.packs.map(r=>`<tr><td>${esc(r[0]||'—')}${r[1]?` <small>${esc(r[1])}</small>`:''}</td><td>${r[2]?esc(r[2]):'<span class="na">สอบถามราคา</span>'}</td></tr>`).join('')}</table></div>`:'';
+  const hasPrice=(p.packs||[]).some(r=>r[2]);const packs=(p.packs||[]).length?`<div class="card sec"><h4>${hasPrice?'ขนาดบรรจุ และราคา':'ขนาดบรรจุ'}</h4><table><tr><th>ขนาดบรรจุ</th>${hasPrice?'<th style="text-align:right">ราคา (Sticker Price)</th>':''}</tr>${p.packs.map(r=>`<tr><td>${esc(r[0]||'—')}${r[1]?` <small>${esc(r[1])}</small>`:''}</td>${hasPrice?`<td>${r[2]?esc(r[2]):'<span class="na">สอบถามราคา</span>'}</td>`:''}</tr>`).join('')}</table></div>`:'';
   const ing=(p.ing||[]).length?`<div class="card sec"><h4>${esc(p.ingTitle||'ส่วนประกอบสำคัญ')}</h4><table>${p.ing.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</table></div>`:'';
   const notes=(p.notes||[]).length?`<div class="card sec"><h4>ข้อมูลเพิ่มเติม</h4>${p.notes.map(n=>`<div class="t">${esc(n)}</div>`).join('')}</div>`:'';
   const files=[['เอกสาร',p.docs],['งานวิจัย',p.research]].map(([t,a])=>(a||[]).length?`<div class="card sec"><h4>${t}</h4>${a.map(d=>`<div class="t"><a style="color:var(--g1)" href="${esc(d.src)}" target="_blank" rel="noopener">${esc(d.title||d.src)}</a></div>`).join('')}</div>`:'').join('');
